@@ -1,0 +1,23 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+*.php
+!wp-config-sample.php
+!index.php
+readme.html
+license.txt
+
+# wp-content ignored folders
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+
+# Sensitive configuration
+wp-config.php
+.htaccess
+*.sql
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
